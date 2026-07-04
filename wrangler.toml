@@ -1,0 +1,20 @@
+name = "animeverse"
+main = "src/index.js"
+compatibility_date = "2026-07-04"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# اتصال به TMDB — کلید را به‌صورت Secret ذخیره کنید:
+#   npx wrangler secret put TMDB_API_KEY
+# برای توسعه‌ی محلی در فایل .dev.vars:
+#   TMDB_API_KEY = "xxxxxxxx"
+[vars]
+TMDB_BASE = "https://api.themoviedb.org/3"
+TMDB_IMG = "https://image.tmdb.org/t/p"
+
+# در صورت نیاز به کش داده‌ها می‌توانید از KV استفاده کنید:
+# [[kv_namespaces]]
+# binding = "ANIME_CACHE"
+# id = "xxxxxxxxxxxxxxxxxxxx"
